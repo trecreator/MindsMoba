@@ -1,0 +1,15 @@
+!SpriteSheet
+Id: c0b69fe4-34e9-4f05-8315-5630ce6732d6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Type: UI
+ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+Packing: {}
+Sprites:
+    3ba1a37bcf0f619fefc60f427f6b5de5:
+        Source: !file ../../Resources/UI/ProgressBar/BigProgressBarExtern.png
+        Name: BigProgressBarExtern
+        TextureRegion: {X: 0, Y: 0, Width: 2125, Height: 236}
+        Center: {X: 0.0, Y: 0.0}
+        Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
+        BorderColor: {R: 0, G: 0, B: 0, A: 0}

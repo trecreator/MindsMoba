@@ -1,0 +1,151 @@
+!SceneAsset
+Id: 83938a0a-8faf-4dcf-bc2c-4a297d322c16
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! d16ac5f0-60f7-495b-ba88-29b3334187b4
+        - ref!! 51f620a0-dfbc-4ece-bde6-87a5470df121
+        - ref!! d459091e-7825-431c-a5b5-03a399f2e575
+        - ref!! 9f420a90-9f60-4ca9-83c4-8ea7b6b0c3ed
+        - ref!! 4d73d38d-fce8-4bc1-872b-7a78ec42c08d
+        - ref!! a3873018-9bed-42ee-bc49-4bbcf5e4f451
+    Parts:
+        -   Entity:
+                Id: 4d73d38d-fce8-4bc1-872b-7a78ec42c08d
+                Name: Minion
+                Components:
+                    da7b0c1d16de2baf2166b2e977bdb31a: !TransformComponent
+                        Id: bd3599ef-b698-4fff-b9d1-38c710c3e3f8
+                        Position: {X: -0.26428747, Y: 1.2084737, Z: 1.9854177}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    68d2aa7f5165a9ad1a623a7a22401fed: !ModelComponent
+                        Id: 70e25bd9-ebfd-43eb-84e0-32281609c345
+                        Model: 4df44d2d-a59f-4d71-8bc4-1ec2a179d226:Sphere
+                        Materials: {}
+                    12715386ee4603977169c2fdcc629316: !MindsMoba.Entities.EntityScript,MindsMoba.Game
+                        Id: f039dcfc-e876-4576-bc68-cc2ec4be125d
+                        simUnit: null
+                        uiComponentRef: null
+                        initialComponents:
+                            554aba208f44fc8b8fd2ba99a9ea9272: !MindsMoba.Components.HealthScript,MindsMoba.Game
+                                HB: null
+                                BonusHealth:
+                                    Value: 180.0
+                                InitialBaseHealth:
+                                    Value: 180.0
+                                BonusBaseHealth:
+                                    Value: 0.0
+                                BaseHealthRegen:
+                                    Value: 0.0
+                                BaseArmor:
+                                    Value: 0.0
+                                BaseMagicResist:
+                                    Value: 0.0
+                                HealthGrowthPerLevel:
+                                    Value: 0.0
+                                ArmorGrowthPerLevel:
+                                    Value: 0.0
+                                MagicResistGrowthPerLevel:
+                                    Value: 0.0
+                                Health:
+                                    Value: 360.0
+        -   Entity:
+                Id: 51f620a0-dfbc-4ece-bde6-87a5470df121
+                Name: Directional light
+                Components:
+                    a3294146fd186c7e2c4ba3f89c23bda9: !TransformComponent
+                        Id: b05eb31c-ea12-49c9-8e06-08af2c0ec598
+                        Position: {X: 0.0, Y: 1.9772533, Z: 0.0}
+                        Rotation: {X: 1.131334E-08, Y: -0.9659258, Z: -0.25881904, W: -4.222196E-08}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    1392ba253a6ff62041052ab2bd43f031: !LightComponent
+                        Id: 29c9b226-4111-4a29-abc6-10af545c8794
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Enabled: true
+                                Filter: !LightShadowMapFilterTypePcf
+                                    FilterSize: Filter5x5
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}
+                        Intensity: 20.0
+        -   Entity:
+                Id: 9f420a90-9f60-4ca9-83c4-8ea7b6b0c3ed
+                Name: Ground
+                Components:
+                    d5c7ca36f804083db3f15ac9ab641c02: !TransformComponent
+                        Id: b326d088-7144-4da3-a800-fe7ff0ffbc60
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    deb336a23085d13904bc8d091ff606d6: !ModelComponent
+                        Id: 9ca43883-1492-4f2c-aa5e-6f93ea1f3223
+                        Model: ce0fd336-e183-4a46-a64f-426ff05d4032:Ground
+                        Materials: {}
+        -   Entity:
+                Id: a3873018-9bed-42ee-bc49-4bbcf5e4f451
+                Name: MatchManager
+                Components:
+                    8c074df76ad2e477d7e683221b18f51b: !TransformComponent
+                        Id: 156a6de6-fe1a-432e-b85e-792734ef974d
+                        Position: {X: -1.9803954, Y: 0.0, Z: -2.618949}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e260de5c164f41a607b1d7fe4830403a: !MindsMoba.Match.MatchManager,MindsMoba.Game
+                        Id: 59342437-ef7b-41fb-b4af-6415feb495ed
+                        Priority: -1000
+        -   Entity:
+                Id: d16ac5f0-60f7-495b-ba88-29b3334187b4
+                Name: Camera
+                Components:
+                    36b359e68b0290ee214d73ef7f738119: !TransformComponent
+                        Id: 2eb9a8b2-591d-4db6-b9ef-8c38ca9de348
+                        Position: {X: 2.6, Y: 0.6, Z: -1.0}
+                        Rotation: {X: 0.0, Y: 0.82903755, Z: 0.0, W: 0.5591929}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    b726fc1f69cda6d15dd325f4bcba02c6: !CameraComponent
+                        Id: b966b644-9338-41d5-a60a-d0c145e2e6e0
+                        Name: null
+                        Projection: Perspective
+                        VerticalFieldOfView: 38.0
+                        FarClipPlane: 730.0
+                        Slot: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
+                    ca3e7a5c012aff45b1d7e89014bd58cf: !MindsMoba.BasicCameraController,MindsMoba.Game
+                        Id: 97c4e91e-7bae-4e8a-9fd6-0a5e4264913c
+                        Gamepad: false
+                        KeyboardMovementSpeed: {X: 5.0, Y: 5.0, Z: 5.0}
+                        TouchMovementSpeed: {X: 0.7, Y: 0.7, Z: 0.3}
+                        SpeedFactor: 5.0
+                        KeyboardRotationSpeed: {X: 3.0, Y: 3.0}
+                        MouseRotationSpeed: {X: 1.0, Y: 1.0}
+                        TouchRotationSpeed: {X: 1.0, Y: 0.7}
+        -   Entity:
+                Id: d459091e-7825-431c-a5b5-03a399f2e575
+                Name: Skybox
+                Components:
+                    206c788bf63948dea65f1aa997f4c95f: !TransformComponent
+                        Id: cda3fb0c-a23e-4aa4-b7f1-27088e534dbf
+                        Position: {X: 0.0, Y: 2.0, Z: -2.6796842}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    50ab9d07393b0d80a6cff9ffb3104e4a: !BackgroundComponent
+                        Id: bee30639-6a94-4d51-bcb1-49f402711224
+                        Texture: 44328e00-cdfb-46d8-9b38-2e2b2d63c300:Skybox texture
+                    5733ca1e623fcf399f389e2b0e7c54ec: !LightComponent
+                        Id: 4e1f0add-3aa2-4c69-b75d-7e07d0743b8a
+                        Type: !LightSkybox
+                            Skybox: 1064a9ba-65ff-4373-8ea0-2752cbbd2689:Skybox

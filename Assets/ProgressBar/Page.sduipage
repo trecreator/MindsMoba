@@ -1,0 +1,79 @@
+!UIPageAsset
+Id: d62248c8-a008-4290-8273-3323ba395281
+SerializedVersion: {Stride: 2.1.0.1}
+Tags: []
+Design:
+    Resolution: {X: 1280.0, Y: 720.0, Z: 1000.0}
+Hierarchy:
+    RootParts:
+        - !Grid ref!! 284a9200-b8ad-411b-b9c9-f1439d730790
+    Parts:
+        -   UIElement: !Grid
+                Id: 284a9200-b8ad-411b-b9c9-f1439d730790
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Depth: 0.0
+                DepthAlignment: Front
+                Margin: {}
+                MinimumDepth: 500.0
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 0.0
+                Children:
+                    e5cf28d7cedae9eefa25529bc1678506: !Grid ref!! 2e6bc170-a488-436a-9fec-9b81acd17689
+                    9c9eebb1232e907528a4808f7b530680: !ImageElement ref!! 47af1aa1-7259-476f-ad9e-1148364851f2
+                RowDefinitions: {}
+                ColumnDefinitions: {}
+                LayerDefinitions: {}
+        -   UIElement: !Grid
+                Id: 2e6bc170-a488-436a-9fec-9b81acd17689
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 0.0
+                Height: 0.0
+                Depth: 0.0
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: FillGrid
+                Children:
+                    f5e05fe1412ea673d8cc73cf1c154a27: !ImageElement ref!! fe436095-fc25-4d58-9037-47301cdbdb4a
+                RowDefinitions: {}
+                ColumnDefinitions:
+                    87be342165284570f84a7e507b220640: {}
+                    b5dc06b1b18d1de0fbece44d8676e9b0: {}
+                LayerDefinitions: {}
+        -   UIElement: !ImageElement
+                Id: 47af1aa1-7259-476f-ad9e-1148364851f2
+                DependencyProperties:
+                    af122b463f1389066d7d10a21179536d~Panel.ZIndexPropertyKey: -1
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 640.0
+                Height: 71.077644
+                Depth: 0.0
+                HorizontalAlignment: Center
+                VerticalAlignment: Center
+                Margin: {Left: 312.5, Top: 323.46158, Right: 312.5, Bottom: 323.461}
+                MinimumWidth: 650.0
+                MinimumHeight: 700.0
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Source: !SpriteFromSheet
+                    Sheet: c0b69fe4-34e9-4f05-8315-5630ce6732d6:ProgressBar/ExternBigProgressBar
+                Color: {R: 255, G: 255, B: 255, A: 255}
+        -   UIElement: !ImageElement
+                Id: fe436095-fc25-4d58-9037-47301cdbdb4a
+                DependencyProperties:
+                    86825649b76250bb693e4b208613f453~GridBase.ColumnPropertyKey: 0
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 640.0
+                Height: 200.0
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Source: !SpriteFromSheet
+                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:ProgressBar/InternBigProgressBar
+                Color: {R: 255, G: 255, B: 255, A: 255}
