@@ -51,6 +51,9 @@
         }
       },
       "Microsoft.Build.Framework/17.7.2": {
+        "dependencies": {
+          "System.Security.Permissions": "8.0.0"
+        },
         "runtime": {
           "lib/net7.0/Microsoft.Build.Framework.dll": {
             "assemblyVersion": "15.1.0.0",
@@ -63,7 +66,13 @@
           "Microsoft.Build.Framework": "17.7.2",
           "Microsoft.Build.Utilities.Core": "17.7.2",
           "Microsoft.NET.StringTools": "17.7.2",
-          "Microsoft.VisualStudio.Setup.Configuration.Interop": "3.8.2112"
+          "Microsoft.VisualStudio.Setup.Configuration.Interop": "3.8.2112",
+          "System.CodeDom": "10.0.0",
+          "System.Configuration.ConfigurationManager": "8.0.0",
+          "System.Resources.Extensions": "8.0.0",
+          "System.Security.Cryptography.Pkcs": "9.0.6",
+          "System.Security.Cryptography.Xml": "7.0.1",
+          "System.Security.Permissions": "8.0.0"
         },
         "runtime": {
           "lib/net7.0/Microsoft.Build.Tasks.Core.dll": {
@@ -76,7 +85,9 @@
         "dependencies": {
           "Microsoft.Build.Framework": "17.7.2",
           "Microsoft.NET.StringTools": "17.7.2",
-          "Microsoft.VisualStudio.Setup.Configuration.Interop": "3.8.2112"
+          "Microsoft.VisualStudio.Setup.Configuration.Interop": "3.8.2112",
+          "System.Configuration.ConfigurationManager": "8.0.0",
+          "System.Security.Permissions": "8.0.0"
         },
         "runtime": {
           "lib/net7.0/Microsoft.Build.Utilities.Core.dll": {
@@ -101,77 +112,6 @@
           }
         }
       },
-      "Microsoft.Management.Infrastructure/3.0.0-preview.4": {
-        "dependencies": {
-          "Microsoft.Management.Infrastructure.Runtime.Unix": "3.0.0-preview.4",
-          "Microsoft.Management.Infrastructure.Runtime.Win": "3.0.0-preview.4"
-        }
-      },
-      "Microsoft.Management.Infrastructure.Runtime.Unix/3.0.0-preview.4": {
-        "runtimeTargets": {
-          "runtimes/unix/lib/netstandard1.6/Microsoft.Management.Infrastructure.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.0.0"
-          }
-        }
-      },
-      "Microsoft.Management.Infrastructure.Runtime.Win/3.0.0-preview.4": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/lib/netstandard1.6/microsoft.management.infrastructure.dll": {
-            "rid": "win-arm64",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-arm64/lib/netstandard1.6/microsoft.management.infrastructure.native.dll": {
-            "rid": "win-arm64",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-x64/lib/netstandard1.6/microsoft.management.infrastructure.dll": {
-            "rid": "win-x64",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-x64/lib/netstandard1.6/microsoft.management.infrastructure.native.dll": {
-            "rid": "win-x64",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-x86/lib/netstandard1.6/microsoft.management.infrastructure.dll": {
-            "rid": "win-x86",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-x86/lib/netstandard1.6/microsoft.management.infrastructure.native.dll": {
-            "rid": "win-x86",
-            "assetType": "runtime",
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-arm64/native/microsoft.management.infrastructure.native.unmanaged.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "10.0.17763.30000"
-          },
-          "runtimes/win-x64/native/microsoft.management.infrastructure.native.unmanaged.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "6.3.9600.18144"
-          },
-          "runtimes/win-x86/native/microsoft.management.infrastructure.native.unmanaged.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "6.3.9600.18144"
-          }
-        }
-      },
       "Microsoft.NET.StringTools/17.7.2": {
         "runtime": {
           "lib/net7.0/Microsoft.NET.StringTools.dll": {
@@ -185,6 +125,22 @@
           "lib/netstandard2.1/Microsoft.VisualStudio.Setup.Configuration.Interop.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "3.8.2112.61926"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/8.0.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/Microsoft.Win32.SystemEvents.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -258,17 +214,6 @@
           }
         }
       },
-      "SharpDX.DirectInput/4.2.0": {
-        "dependencies": {
-          "SharpDX": "4.2.0"
-        },
-        "runtime": {
-          "lib/netstandard1.3/SharpDX.DirectInput.dll": {
-            "assemblyVersion": "4.2.0.0",
-            "fileVersion": "4.2.0.0"
-          }
-        }
-      },
       "SharpDX.DXGI/4.2.0": {
         "dependencies": {
           "SharpDX": "4.2.0"
@@ -287,17 +232,6 @@
         },
         "runtime": {
           "lib/netstandard1.1/SharpDX.MediaFoundation.dll": {
-            "assemblyVersion": "4.2.0.0",
-            "fileVersion": "4.2.0.0"
-          }
-        }
-      },
-      "SharpDX.XInput/4.2.0": {
-        "dependencies": {
-          "SharpDX": "4.2.0"
-        },
-        "runtime": {
-          "lib/netstandard1.1/SharpDX.XInput.dll": {
             "assemblyVersion": "4.2.0.0",
             "fileVersion": "4.2.0.0"
           }
@@ -407,7 +341,8 @@
       "Stride/4.3.0.2507": {
         "dependencies": {
           "Stride.Core.Mathematics": "4.3.0.2507",
-          "Stride.Core.Serialization": "4.3.0.2507"
+          "Stride.Core.Serialization": "4.3.0.2507",
+          "System.Drawing.Common": "8.0.1"
         },
         "runtime": {
           "lib/net10.0/Stride.dll": {
@@ -582,7 +517,7 @@
           "Stride.Graphics": "4.3.0.2507"
         },
         "runtime": {
-          "lib/net10.0-windows7.0/Direct3D11/Stride.Games.dll": {
+          "lib/net10.0/Direct3D11/Stride.Games.dll": {
             "assemblyVersion": "4.3.0.2507",
             "fileVersion": "4.3.0.2507"
           }
@@ -658,13 +593,10 @@
       },
       "Stride.Input/4.3.0.2507": {
         "dependencies": {
-          "Microsoft.Management.Infrastructure": "3.0.0-preview.4",
-          "SharpDX.DirectInput": "4.2.0",
-          "SharpDX.XInput": "4.2.0",
           "Stride.Games": "4.3.0.2507"
         },
         "runtime": {
-          "lib/net10.0-windows7.0/Direct3D11/Stride.Input.dll": {
+          "lib/net10.0/Direct3D11/Stride.Input.dll": {
             "assemblyVersion": "4.3.0.2507",
             "fileVersion": "4.3.0.2507"
           }
@@ -904,6 +836,9 @@
         }
       },
       "Stride.SharpFont/1.0.1": {
+        "dependencies": {
+          "System.Drawing.Common": "8.0.1"
+        },
         "runtime": {
           "lib/net8.0/SharpFont.dll": {
             "assemblyVersion": "4.0.1.200",
@@ -1126,6 +1061,129 @@
           }
         }
       },
+      "System.CodeDom/10.0.0": {
+        "runtime": {
+          "lib/net10.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.52411"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/8.0.0": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.0",
+          "System.Security.Cryptography.ProtectedData": "9.0.6"
+        },
+        "runtime": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Drawing.Common/8.0.1": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.123.58006"
+          }
+        }
+      },
+      "System.Resources.Extensions/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Resources.Extensions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/9.0.6": {
+        "runtime": {
+          "lib/net9.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.625.26613"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.625.26613"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/9.0.6": {
+        "runtime": {
+          "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.625.26613"
+          }
+        }
+      },
+      "System.Security.Cryptography.Xml/7.0.1": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "9.0.6"
+        },
+        "runtime": {
+          "lib/net7.0/System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.222.60605"
+          }
+        }
+      },
+      "System.Security.Permissions/8.0.0": {
+        "dependencies": {
+          "System.Windows.Extensions": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Permissions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Windows.Extensions/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Windows.Extensions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Windows.Extensions.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
       "Ultz.Native.SDL/2.30.8": {
         "runtimeTargets": {
           "runtimes/ios/native/libSDL2.a": {
@@ -1257,27 +1315,6 @@
       "path": "microsoft.extensions.dependencymodel/10.0.0",
       "hashPath": "microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512"
     },
-    "Microsoft.Management.Infrastructure/3.0.0-preview.4": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-kCKOZLxT8satC4vCmXD2rA1tGGSkluB4s/iRQMtnbcLvqLzQyuT68b3+WEz6QvKUEGowjldRtPV/C/+aG0074g==",
-      "path": "microsoft.management.infrastructure/3.0.0-preview.4",
-      "hashPath": "microsoft.management.infrastructure.3.0.0-preview.4.nupkg.sha512"
-    },
-    "Microsoft.Management.Infrastructure.Runtime.Unix/3.0.0-preview.4": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-8/DtnXtaykwi+s4bW/mAxVP9VYkI6dDMsLX544YT/s/4E3TIrhw+1dcs8UxZ8Ryl0QSRMR+LPyinxP/7KdFOwQ==",
-      "path": "microsoft.management.infrastructure.runtime.unix/3.0.0-preview.4",
-      "hashPath": "microsoft.management.infrastructure.runtime.unix.3.0.0-preview.4.nupkg.sha512"
-    },
-    "Microsoft.Management.Infrastructure.Runtime.Win/3.0.0-preview.4": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-rVceAcbK2OQJNtVNnRPDtEiKuT571hNGpJoEuGgmB3eVGxvZQn5L0Otntbl8R6RMZaDj/Z/bi1c4vnF+tKI9MQ==",
-      "path": "microsoft.management.infrastructure.runtime.win/3.0.0-preview.4",
-      "hashPath": "microsoft.management.infrastructure.runtime.win.3.0.0-preview.4.nupkg.sha512"
-    },
     "Microsoft.NET.StringTools/17.7.2": {
       "type": "package",
       "serviceable": true,
@@ -1291,6 +1328,13 @@
       "sha512": "sha512-5qYOpReBk1mc+c+2L3WCsaWAOPTG8VhF0oP3Spm//nj1ArNhAwnax09cW9lWcfVVGcTY35t/ORoydr3uUb98Ow==",
       "path": "microsoft.visualstudio.setup.configuration.interop/3.8.2112",
       "hashPath": "microsoft.visualstudio.setup.configuration.interop.3.8.2112.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9opKRyOKMCi2xJ7Bj7kxtZ1r9vbzosMvRrdEhVhDz8j8MoBGgB+WmC94yH839NPH+BclAjtQ/pyagvi/8gDLkw==",
+      "path": "microsoft.win32.systemevents/8.0.0",
+      "hashPath": "microsoft.win32.systemevents.8.0.0.nupkg.sha512"
     },
     "Serilog/4.0.0": {
       "type": "package",
@@ -1341,13 +1385,6 @@
       "path": "sharpdx.direct3d12/4.2.0",
       "hashPath": "sharpdx.direct3d12.4.2.0.nupkg.sha512"
     },
-    "SharpDX.DirectInput/4.2.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-is6Lm9zULyeTbUaLXktF+MwzmUYE8jofhA+6qgR1HBIyRJ/c2rZbeG1VvvGf4w6ktfq/q3AvUWTNzwgdU/+XOg==",
-      "path": "sharpdx.directinput/4.2.0",
-      "hashPath": "sharpdx.directinput.4.2.0.nupkg.sha512"
-    },
     "SharpDX.DXGI/4.2.0": {
       "type": "package",
       "serviceable": true,
@@ -1361,13 +1398,6 @@
       "sha512": "sha512-HRf6EU+LyqZN7pETlVhxKkpz2E2p9oGPgFcCZ0t7+S6gnrE9qw49Po69t2YeWo6/MT3APh2Fja7hLNB6Yq36cg==",
       "path": "sharpdx.mediafoundation/4.2.0",
       "hashPath": "sharpdx.mediafoundation.4.2.0.nupkg.sha512"
-    },
-    "SharpDX.XInput/4.2.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-mH3soea+aVUaTuFrkwx+zohklDvCczcgtuTiZJbOCyS5GZ/F9se4BsRJ86xTA9baf0drXYbZQj152PN7lnjiwg==",
-      "path": "sharpdx.xinput/4.2.0",
-      "hashPath": "sharpdx.xinput.4.2.0.nupkg.sha512"
     },
     "Silk.NET.Core/2.22.0": {
       "type": "package",
@@ -1606,6 +1636,76 @@
       "sha512": "sha512-0XLsbFKObxZt1A/KsQrpnNR7jYzPkYwchBy4O/IvQ9tOmQrqhZwIa+cKXeGGkyhT9VlFqKY7LxqpellMnRUUHw==",
       "path": "stride.virtualreality/4.3.0.2507",
       "hashPath": "stride.virtualreality.4.3.0.2507.nupkg.sha512"
+    },
+    "System.CodeDom/10.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QWERdKi/tQAx+MbrPxTGcpchqMANnVXNiv2r2tILBBB38E74buD+fABSUhozZ1G9kjbadFB0m+HPFMkhJPeFvA==",
+      "path": "system.codedom/10.0.0",
+      "hashPath": "system.codedom.10.0.0.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JlYi9XVvIREURRUlGMr1F6vOFLk7YSY4p1vHo4kX3tQ0AGrjqlRWHDi66ImHhy6qwXBG3BJ6Y1QlYQ+Qz6Xgww==",
+      "path": "system.configuration.configurationmanager/8.0.0",
+      "hashPath": "system.configuration.configurationmanager.8.0.0.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fdYxcRjQqTTacKId/2IECojlDSFvp7LP5N78+0z/xH7v/Tuw5ZAxu23Y6PTCRinqyu2ePx+Gn1098NC6jM6d+A==",
+      "path": "system.diagnostics.eventlog/8.0.0",
+      "hashPath": "system.diagnostics.eventlog.8.0.0.nupkg.sha512"
+    },
+    "System.Drawing.Common/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-x0rAZECxIGx/YVjN28YRdpqka0+H7YMN9741FUDzipXPDzesd60gef/LI0ZCOcYSDsacTLTHvMAvxHG+TjbNNQ==",
+      "path": "system.drawing.common/8.0.1",
+      "hashPath": "system.drawing.common.8.0.1.nupkg.sha512"
+    },
+    "System.Resources.Extensions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-psnQ6GRQOvt+evda5C4nD5EuV49mz2Tv0DD2JDVDEbE/TKoMukxSkGJcsBJ0pajpPuFRr67syFYlkJ4Wj6A5Zw==",
+      "path": "system.resources.extensions/8.0.0",
+      "hashPath": "system.resources.extensions.8.0.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/9.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Gny8p2mX0jc5rjh+PA4Gx5GG66sj2C+e+ro7+j/3IsKT/bmQ84tGRV+XKaG+5/CTCdwkSSKDWEQ1rJd0J5jE0Q==",
+      "path": "system.security.cryptography.pkcs/9.0.6",
+      "hashPath": "system.security.cryptography.pkcs.9.0.6.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/9.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yErfw/3pZkJE/VKza/Cm5idTpIKOy/vsmVi59Ta5SruPVtubzxb8CtnE8tyUpzs5pr0Y28GUFfSVzAhCLN3F/Q==",
+      "path": "system.security.cryptography.protecteddata/9.0.6",
+      "hashPath": "system.security.cryptography.protecteddata.9.0.6.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Xml/7.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MCxBCtH0GrDuvU63ZODwQHQZPchb24pUAX3MfZ6b13qg246ZD10PRdOvay8C9HBPfCXkymUNwFPEegud7ax2zg==",
+      "path": "system.security.cryptography.xml/7.0.1",
+      "hashPath": "system.security.cryptography.xml.7.0.1.nupkg.sha512"
+    },
+    "System.Security.Permissions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v/BBylw7XevuAsHXoX9dDUUfmBIcUf7Lkz8K3ZXIKz3YRKpw8YftpSir4n4e/jDTKFoaK37AsC3xnk+GNFI1Ow==",
+      "path": "system.security.permissions/8.0.0",
+      "hashPath": "system.security.permissions.8.0.0.nupkg.sha512"
+    },
+    "System.Windows.Extensions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Obg3a90MkOw9mYKxrardLpY2u0axDMrSmy4JCdq2cYbelM2cUwmUir5Bomvd1yxmPL9h5LVHU1tuKBZpUjfASg==",
+      "path": "system.windows.extensions/8.0.0",
+      "hashPath": "system.windows.extensions.8.0.0.nupkg.sha512"
     },
     "Ultz.Native.SDL/2.30.8": {
       "type": "package",

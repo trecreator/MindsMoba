@@ -71,7 +71,7 @@ public class EntityScript : SyncScript
 
            
             healthBar = new Entity("HealthBar");
-            var page = Content.Load<UIPage>("/ProgressBar/Page");
+            var page = Content.Load<UIPage>("ProgressBar/Page");
             if (page == null) { return; }
                
 

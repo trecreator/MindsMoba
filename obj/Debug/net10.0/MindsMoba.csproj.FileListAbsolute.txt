@@ -1,0 +1,12 @@
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\bin\Debug\net10.0\MindsMoba.deps.json
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\bin\Debug\net10.0\MindsMoba.dll
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\bin\Debug\net10.0\MindsMoba.pdb
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.csproj.AssemblyReference.cache
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.AssemblyInfoInputs.cache
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.AssemblyInfo.cs
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.dll
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\refint\MindsMoba.dll
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.pdb
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\ref\MindsMoba.dll

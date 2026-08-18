@@ -1,4 +1,3 @@
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\Accessibility.dll
 C:\Users\Pichau\.nuget\packages\stride.physics\4.3.0.2507\lib\net10.0\BulletSharp.NetStandard.dll
 C:\Users\Pichau\.nuget\packages\stride.core.shaders\4.3.0.2507\lib\net10.0\CppNet.dll
 C:\Users\Pichau\.nuget\packages\ffmpeg.autogen\3.4.0.2\lib\netstandard2.0\FFmpeg.AutoGen.dll
@@ -10,40 +9,24 @@ C:\Users\Pichau\.nuget\packages\microsoft.build.utilities.core\17.7.2\ref\net7.0
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Microsoft.CSharp.dll
 C:\Users\Pichau\.nuget\packages\microsoft.dotnet.platformabstractions\3.1.6\lib\netstandard2.0\Microsoft.DotNet.PlatformAbstractions.dll
 C:\Users\Pichau\.nuget\packages\microsoft.extensions.dependencymodel\10.0.0\lib\net10.0\Microsoft.Extensions.DependencyModel.dll
-C:\Users\Pichau\.nuget\packages\microsoft.management.infrastructure\3.0.0-preview.4\ref\netstandard1.6\Microsoft.Management.Infrastructure.dll
-C:\Users\Pichau\.nuget\packages\microsoft.management.infrastructure\3.0.0-preview.4\ref\netstandard1.6\Microsoft.Management.Infrastructure.Native.dll
 C:\Users\Pichau\.nuget\packages\microsoft.net.stringtools\17.7.2\ref\net7.0\Microsoft.NET.StringTools.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Microsoft.VisualBasic.Core.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\Microsoft.VisualBasic.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\Microsoft.VisualBasic.Forms.dll
+C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Microsoft.VisualBasic.dll
 C:\Users\Pichau\.nuget\packages\microsoft.visualstudio.setup.configuration.interop\3.8.2112\lib\netstandard2.1\Microsoft.VisualStudio.Setup.Configuration.Interop.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Microsoft.Win32.Primitives.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\Microsoft.Win32.Registry.AccessControl.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Microsoft.Win32.Registry.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Pichau\.nuget\packages\microsoft.win32.systemevents\8.0.0\lib\net8.0\Microsoft.Win32.SystemEvents.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\mscorlib.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\netstandard.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationCore.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.Aero.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.Aero2.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.AeroLite.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.Classic.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.Luna.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationFramework.Royale.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\PresentationUI.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\ReachFramework.dll
 C:\Users\Pichau\.nuget\packages\serilog\4.0.0\lib\net8.0\Serilog.dll
 C:\Users\Pichau\.nuget\packages\serilog.sinks.console\6.1.1\lib\net8.0\Serilog.Sinks.Console.dll
 C:\Users\Pichau\.nuget\packages\servicewire\5.5.4\lib\netstandard2.0\ServiceWire.dll
 C:\Users\Pichau\.nuget\packages\sharpdx.d3dcompiler\4.2.0\lib\netstandard1.1\SharpDX.D3DCompiler.dll
 C:\Users\Pichau\.nuget\packages\sharpdx.direct3d11\4.2.0\lib\netstandard1.1\SharpDX.Direct3D11.dll
 C:\Users\Pichau\.nuget\packages\sharpdx.direct3d12\4.2.0\lib\netstandard1.1\SharpDX.Direct3D12.dll
-C:\Users\Pichau\.nuget\packages\sharpdx.directinput\4.2.0\lib\netstandard1.3\SharpDX.DirectInput.dll
 C:\Users\Pichau\.nuget\packages\sharpdx\4.2.0\lib\netstandard1.1\SharpDX.dll
 C:\Users\Pichau\.nuget\packages\sharpdx.dxgi\4.2.0\lib\netstandard1.1\SharpDX.DXGI.dll
 C:\Users\Pichau\.nuget\packages\sharpdx.mediafoundation\4.2.0\lib\netstandard1.1\SharpDX.MediaFoundation.dll
-C:\Users\Pichau\.nuget\packages\sharpdx.xinput\4.2.0\lib\netstandard1.1\SharpDX.XInput.dll
 C:\Users\Pichau\.nuget\packages\stride.sharpfont\1.0.1\lib\net8.0\SharpFont.dll
 C:\Users\Pichau\.nuget\packages\silk.net.core\2.22.0\lib\net6.0\Silk.NET.Core.dll
 C:\Users\Pichau\.nuget\packages\silk.net.maths\2.22.0\lib\net5.0\Silk.NET.Maths.dll
@@ -63,9 +46,9 @@ C:\Users\Pichau\.nuget\packages\stride.core.serialization\4.3.0.2507\lib\net10.0
 C:\Users\Pichau\.nuget\packages\stride.core.shaders\4.3.0.2507\lib\net10.0\Stride.Core.Shaders.dll
 C:\Users\Pichau\.nuget\packages\stride\4.3.0.2507\lib\net10.0\Stride.dll
 C:\Users\Pichau\.nuget\packages\stride.engine\4.3.0.2507\lib\net10.0\Stride.Engine.dll
-C:\Users\Pichau\.nuget\packages\stride.games\4.3.0.2507\lib\net10.0-windows7.0\Stride.Games.dll
+C:\Users\Pichau\.nuget\packages\stride.games\4.3.0.2507\lib\net10.0\Stride.Games.dll
 C:\Users\Pichau\.nuget\packages\stride.graphics\4.3.0.2507\lib\net10.0\Stride.Graphics.dll
-C:\Users\Pichau\.nuget\packages\stride.input\4.3.0.2507\lib\net10.0-windows7.0\Stride.Input.dll
+C:\Users\Pichau\.nuget\packages\stride.input\4.3.0.2507\lib\net10.0\Stride.Input.dll
 C:\Users\Pichau\.nuget\packages\stride.irony\4.3.0.2507\lib\net10.0\Stride.Irony.dll
 C:\Users\Pichau\.nuget\packages\stride.native\4.3.0.2507\lib\net10.0\Stride.Native.dll
 C:\Users\Pichau\.nuget\packages\stride.navigation\4.3.0.2507\lib\net10.0\Stride.Navigation.dll
@@ -80,7 +63,7 @@ C:\Users\Pichau\.nuget\packages\stride.video\4.3.0.2507\lib\net10.0\Stride.Video
 C:\Users\Pichau\.nuget\packages\stride.virtualreality\4.3.0.2507\lib\net10.0\Stride.VirtualReality.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.AppContext.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Buffers.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.CodeDom.dll
+C:\Users\Pichau\.nuget\packages\system.codedom\10.0.0\lib\net10.0\System.CodeDom.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Collections.Concurrent.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Collections.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Collections.Immutable.dll
@@ -92,35 +75,30 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.ComponentModel.EventBasedAsync.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.ComponentModel.Primitives.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.ComponentModel.TypeConverter.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Pichau\.nuget\packages\system.configuration.configurationmanager\8.0.0\lib\net8.0\System.Configuration.ConfigurationManager.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Configuration.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Console.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Core.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Data.Common.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Data.DataSetExtensions.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Data.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Design.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.Contracts.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.Debug.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.DiagnosticSource.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.EventLog.dll
+C:\Users\Pichau\.nuget\packages\system.diagnostics.eventlog\8.0.0\lib\net8.0\System.Diagnostics.EventLog.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.FileVersionInfo.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.PerformanceCounter.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.Process.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.StackTrace.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.TextWriterTraceListener.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.Tools.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.TraceSource.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Diagnostics.Tracing.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.DirectoryServices.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Drawing.Common.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Drawing.Design.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Drawing.dll
+C:\Users\Pichau\.nuget\packages\system.drawing.common\8.0.1\lib\net8.0\System.Drawing.Common.dll
+C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Drawing.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Drawing.Primitives.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Dynamic.Runtime.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Formats.Asn1.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Formats.Nrbf.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Formats.Tar.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Globalization.Calendars.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Globalization.dll
@@ -137,7 +115,6 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.FileSystem.Watcher.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.IsolatedStorage.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.MemoryMappedFiles.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.IO.Packaging.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.Pipelines.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.Pipes.AccessControl.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.IO.Pipes.dll
@@ -171,9 +148,6 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Numerics.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Numerics.Vectors.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.ObjectModel.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Printing.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Private.Windows.Core.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Private.Windows.GdiPlus.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.DispatchProxy.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.Emit.dll
@@ -183,7 +157,7 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.Metadata.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.Primitives.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Reflection.TypeExtensions.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Resources.Extensions.dll
+C:\Users\Pichau\.nuget\packages\system.resources.extensions\8.0.0\lib\net8.0\System.Resources.Extensions.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Resources.Reader.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Resources.ResourceManager.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Resources.Writer.dll
@@ -211,13 +185,13 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.Encoding.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.OpenSsl.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Pichau\.nuget\packages\system.security.cryptography.pkcs\9.0.6\lib\net9.0\System.Security.Cryptography.Pkcs.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.Primitives.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Pichau\.nuget\packages\system.security.cryptography.protecteddata\9.0.6\lib\net9.0\System.Security.Cryptography.ProtectedData.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.X509Certificates.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Security.Cryptography.Xml.dll
+C:\Users\Pichau\.nuget\packages\system.security.cryptography.xml\7.0.1\lib\net7.0\System.Security.Cryptography.Xml.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Security.Permissions.dll
+C:\Users\Pichau\.nuget\packages\system.security.permissions\8.0.0\lib\net8.0\System.Security.Permissions.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Principal.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.Principal.Windows.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Security.SecureString.dll
@@ -245,17 +219,8 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.ValueTuple.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Web.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Web.HttpUtility.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Controls.Ribbon.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Windows.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Extensions.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Forms.Design.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Forms.Design.Editors.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Forms.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Forms.Primitives.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Input.Manipulations.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Presentation.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Windows.Primitives.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\System.Xaml.dll
+C:\Users\Pichau\.nuget\packages\system.windows.extensions\8.0.0\lib\net8.0\System.Windows.Extensions.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.Linq.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.ReaderWriter.dll
@@ -265,10 +230,5 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\Syste
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.XmlSerializer.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.XPath.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\System.Xml.XPath.XDocument.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\UIAutomationClient.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\UIAutomationClientSideProviders.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\UIAutomationProvider.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\UIAutomationTypes.dll
 C:\Users\Pichau\.nuget\packages\vortice.vulkan\2.1.2\lib\net9.0\Vortice.Vulkan.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\WindowsBase.dll
-C:\Program Files\dotnet\packs\Microsoft.WindowsDesktop.App.Ref\10.0.0\ref\net10.0\WindowsFormsIntegration.dll
+C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\10.0.0\ref\net10.0\WindowsBase.dll
