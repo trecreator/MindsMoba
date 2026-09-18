@@ -14,7 +14,9 @@ using Stride.Core.Serialization;
 using System.Runtime.Serialization;
 using MindsMoba.UI;
 using MindsMoba.Components;
+using Stride.Input;
 using Stride.Graphics;
+using System.Security.Cryptography;
 
 namespace MindsMoba.Entities;
 
@@ -49,7 +51,7 @@ public class EntityScript : SyncScript
         simUnit.InitializeComponents();
         CreateHealthBar();
 
-        //Aqui tem um erro
+        
         if (healthBar != null)
         {
             //Inicia a barra de vida principal, se existir
@@ -71,9 +73,12 @@ public class EntityScript : SyncScript
 
            
             healthBar = new Entity("HealthBar");
+           
             var page = Content.Load<UIPage>("ProgressBar/Page");
             if (page == null) { return; }
-               
+
+            simUnit.Get<HealthBar>().barColor = new Color(235, 25, 0);
+            simUnit.Get<HealthScript>().HB = simUnit.Get<HealthBar>();
 
             var uiComponent = new UIComponent
             {
@@ -81,34 +86,52 @@ public class EntityScript : SyncScript
                 IsFullScreen = false,
                 IsBillboard = true,
                 IsFixedSize = true,
-                Size = new Vector3(1f, 0.2f, 1f),
-                Page = page
+                SnapText = true,
+                Size = new Vector3(0.8f, 0.4f, 1), // 11, 5, 1 originalmente
+                Resolution = new Vector3(1280, 720, 1000),
+                Page = page,
+                Enabled = true,
+                
+                
 
             };
+            
+            
             healthBar.Add(uiComponent);
             healthBar.Transform.Position = new Vector3(0, 2f, 0);
             Entity.AddChild(healthBar);
             uiComponentRef = uiComponent;
 
+            
+
+
         }
+     
     }
-    public override void Update()
+ public override void Update()
+{
+   
+
+    if (matchManager == null)
     {
-        
-        
-
-          
-
-
-
-        
-        
-        if (matchManager == null) { matchManager = Services.GetService<MatchManager>(); return; }
-        
-        
-            Entity.Transform.Position = new Vector3(simUnit.position.rawX, simUnit.position.rawY, simUnit.position.rawZ);
-        
+        matchManager = Services.GetService<MatchManager>();
+        return;
     }
+    
+    Entity.Transform.Position = new Vector3(
+        simUnit.position.rawX,
+        simUnit.position.rawY,
+        simUnit.position.rawZ
+    );
+
+    HealthBar healthBar = simUnit?.Get<HealthBar>();
+
+        if (healthBar != null)
+        {
+            healthBar.UpdateAnimation(Game.UpdateTime);
+        }
+        if(Input.IsKeyReleased(Keys.E)){simUnit.Get<HealthScript>().Health -= 80;};
+}
 }
 
 public class SimUnit : SimulationTick{
@@ -163,11 +186,7 @@ public class SimUnit : SimulationTick{
      
     }
 
-    public void Tick(){
-    FixedFloat timer = 0;
-    timer++;
-    if(timer > 2000){healthScript.Health = healthScript.MaxHealth / 2;} //Testa se a barra de progresso funciona
-    }
+    public void Tick(){}
 
     public void MatchMakerStart()
     {
@@ -182,11 +201,10 @@ public class SimUnit : SimulationTick{
         healthScript = this.Get<HealthScript>();
         if(healthScript != null)
         {
-            healthScript.Health = healthScript.MaxHealth;
             HealthBar healthBar = new HealthBar();
-            healthBar.barColor = new Color(255,0,0);
-            this.Add(healthBar);
-            healthScript.HB = healthBar;
+            components.Add(healthBar);
+            healthScript.Start(this);
+            healthScript.Health = healthScript.MaxHealth;
             
         }
       

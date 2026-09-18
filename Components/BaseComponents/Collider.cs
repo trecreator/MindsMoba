@@ -15,7 +15,7 @@ using System.Net.WebSockets;
 
 namespace MindsMoba.Components.BaseComponents;
 
-public class Collider : SimulationTick
+public class Collider : Component, SimulationTick
 {
 
 
@@ -23,7 +23,7 @@ public class Collider : SimulationTick
     public FixedVector3 position;
     public int radius;
     protected Grid grid;
-    public SimUnit parent;
+    
 
     
 

@@ -6,7 +6,7 @@ Archetype: 823a81bf-bac0-4552-9267-aeed499c40df:DefaultGraphicsCompositorLevel10
 Cameras:
     de2e75c3b2b23e54162686363f3f138e:
         Id: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
-        Name: Main
+        Name*: Main
 RenderStages:
     47116750c1a5d449b4ad3625f71439b3:
         Id: 3146655b-88a9-4e75-b36e-58dc366b3b29
@@ -215,7 +215,7 @@ SharedRenderers:
         DebugRenderStages: {}
 Game: !Stride.Rendering.Compositing.SceneCameraRenderer,Stride.Engine
     Id: c4dd00d0-a497-4145-a283-e5eea665476f
-    Camera: ref!! 297c05cb-60f9-4b2b-af40-c8f1d5763dba
+    Camera*: ref!! 297c05cb-60f9-4b2b-af40-c8f1d5763dba
     Child: !Stride.Rendering.Compositing.SceneRendererCollection,Stride.Rendering
         Id: 666abf2d-032f-48d6-90ac-70f35e7ab4d6
         Children:

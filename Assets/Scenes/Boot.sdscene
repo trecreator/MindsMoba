@@ -1,0 +1,23 @@
+!SceneAsset
+Id: 188e4004-36bb-4abd-9bf8-0d0e93bc3d1e
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! e841ac0d-56aa-4c7e-bd25-91b461e4d35b
+    Parts:
+        -   Entity:
+                Id: e841ac0d-56aa-4c7e-bd25-91b461e4d35b
+                Name: BootComponent
+                Components:
+                    7f536f68e2b869a54a4b6fe21385285c: !TransformComponent
+                        Id: 9e926edd-c1c2-40c9-9b93-4a533ab7a869
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    21f254bc0d18464dc1843e4f0585d96e: !MindsMoba.Match.BootScript,MindsMoba
+                        Id: eb1824c6-e38e-4a91-aa80-6728ad39c153
+                        Priority: -1000

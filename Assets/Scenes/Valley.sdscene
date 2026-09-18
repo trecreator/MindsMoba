@@ -6,20 +6,43 @@ ChildrenIds: []
 Offset: {X: 0.0, Y: 0.0, Z: 0.0}
 Hierarchy:
     RootParts:
-        - ref!! d16ac5f0-60f7-495b-ba88-29b3334187b4
         - ref!! 51f620a0-dfbc-4ece-bde6-87a5470df121
         - ref!! d459091e-7825-431c-a5b5-03a399f2e575
         - ref!! 9f420a90-9f60-4ca9-83c4-8ea7b6b0c3ed
         - ref!! 4d73d38d-fce8-4bc1-872b-7a78ec42c08d
         - ref!! f0da8adf-079b-49da-b0d3-3fbfd945cdf3
+        - ref!! 1c8ce0e5-df36-444b-af50-802dea87623f
     Parts:
+        -   Entity:
+                Id: 1c8ce0e5-df36-444b-af50-802dea87623f
+                Name: MainCamera
+                Components:
+                    40dc1c849805a5000a277b18a805d5d8: !TransformComponent
+                        Id: 77eb481d-0b5a-4177-b488-a5ca74751383
+                        Position: {X: -2.0, Y: 2.0, Z: 2.0}
+                        Rotation: {X: -0.23087429, Y: 0.76817393, Z: 0.39988604, W: 0.44350538}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ac5f78b3f39836b2cc5d598686df61a6: !CameraComponent
+                        Id: 1e245fd9-4774-4ad7-b907-9caa5fbc3484
+                        Enabled*: true
+                        Name*: Main
+                        Projection: Perspective
+                        Slot*: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
+                    eb94beba4a9b7f9ead942fc0405aa1fc: !MindsMoba.Player.CameraScript,MindsMoba
+                        Id: 09faa1b9-9ad7-456d-b6b6-0f03f9373d73
+                        LockInChamp: false
+            Base:
+                BasePartAsset: 2c936f30-5669-46d5-b103-cc0bbe1b8479:Scenes/MainCamera
+                BasePartId: a892911b-b2f8-4671-b0ce-8f13be252139
+                InstanceId: 3c409711-02c6-4205-a4cd-98178c45fd35
         -   Entity:
                 Id: 4d73d38d-fce8-4bc1-872b-7a78ec42c08d
                 Name: Minion
                 Components:
                     da7b0c1d16de2baf2166b2e977bdb31a: !TransformComponent
                         Id: bd3599ef-b698-4fff-b9d1-38c710c3e3f8
-                        Position: {X: -0.26428747, Y: 1.2084737, Z: 1.9854177}
+                        Position: {X: -4.1671734, Y: 0.82332253, Z: 1.9854177}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -33,27 +56,34 @@ Hierarchy:
                         uiComponentRef: null
                         initialComponents:
                             c67750a3d2d202ea52f1a329d10ab4b6: !MindsMoba.Components.HealthScript,MindsMoba
+                                parent: null
                                 HB: null
-                                BonusHealth:
-                                    Value: 80.0
-                                InitialBaseHealth:
-                                    Value: 90.0
-                                BonusBaseHealth:
-                                    Value: 0.0
+                                matchManager: null
+                                HealthRegenMultiplier:
+                                    Value: 1.0
                                 BaseHealthRegen:
-                                    Value: 0.0
+                                    Value: 1.0
+                                ArmorMultiplier:
+                                    Value: 1.0
                                 BaseArmor:
                                     Value: 0.0
+                                MagicResistMultiplier:
+                                    Value: 1.0
                                 BaseMagicResist:
-                                    Value: 0.0
-                                HealthGrowthPerLevel:
                                     Value: 0.0
                                 ArmorGrowthPerLevel:
                                     Value: 0.0
                                 MagicResistGrowthPerLevel:
                                     Value: 0.0
                                 Health:
-                                    Value: 170.0
+                                    Value: 0.0
+                                BonusHealth:
+                                    Value: 80.0
+                                InitialBaseHealth:
+                                    Value: 900.0
+                                Level: 0
+                                HealthGrowthPerLevel:
+                                    Value: 0.0
         -   Entity:
                 Id: 51f620a0-dfbc-4ece-bde6-87a5470df121
                 Name: Directional light
@@ -94,32 +124,6 @@ Hierarchy:
                         Model: ce0fd336-e183-4a46-a64f-426ff05d4032:Ground
                         Materials: {}
         -   Entity:
-                Id: d16ac5f0-60f7-495b-ba88-29b3334187b4
-                Name: Camera
-                Components:
-                    36b359e68b0290ee214d73ef7f738119: !TransformComponent
-                        Id: 2eb9a8b2-591d-4db6-b9ef-8c38ca9de348
-                        Position: {X: 2.6, Y: 0.6, Z: -1.0}
-                        Rotation: {X: 0.0, Y: 0.82903755, Z: 0.0, W: 0.5591929}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children: {}
-                    b726fc1f69cda6d15dd325f4bcba02c6: !CameraComponent
-                        Id: b966b644-9338-41d5-a60a-d0c145e2e6e0
-                        Name: null
-                        Projection: Perspective
-                        VerticalFieldOfView: 38.0
-                        FarClipPlane: 730.0
-                        Slot: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
-                    ca3e7a5c012aff45b1d7e89014bd58cf: !MindsMoba.BasicCameraController,MindsMoba.Game
-                        Id: 97c4e91e-7bae-4e8a-9fd6-0a5e4264913c
-                        Gamepad: false
-                        KeyboardMovementSpeed: {X: 5.0, Y: 5.0, Z: 5.0}
-                        TouchMovementSpeed: {X: 0.7, Y: 0.7, Z: 0.3}
-                        SpeedFactor: 5.0
-                        KeyboardRotationSpeed: {X: 3.0, Y: 3.0}
-                        MouseRotationSpeed: {X: 1.0, Y: 1.0}
-                        TouchRotationSpeed: {X: 1.0, Y: 0.7}
-        -   Entity:
                 Id: d459091e-7825-431c-a5b5-03a399f2e575
                 Name: Skybox
                 Components:
@@ -148,4 +152,7 @@ Hierarchy:
                         Children: {}
                     7cae5095018a0514611478180ab391ab: !MindsMoba.Match.MatchManager,MindsMoba
                         Id: 2aa06d93-3b92-4399-864e-b35fbc53f27f
-                        Priority: -1000
+                        Priority: -999
+                        tickables: {}
+                        timePast:
+                            Value: 0.0

@@ -9,62 +9,127 @@ using Stride.Input;
 using MindsMoba.Components.BaseComponents;
 using Stride.Engine;
 using MindsMoba.UI;
+using MindsMoba.Match;
+using MindsMoba.Entities;
+using Serilog;
 
 
 
 namespace MindsMoba.Components;
 
 [DataContract]
-public class HealthScript : Component
+public class HealthScript : Component, SimulationTick
 {
     
-    public HealthBar? HB;
-  
-    public FixedFloat Health { get { return InitialBaseHealth + BonusHealth; } set { BonusHealth = value - (InitialBaseHealth + BonusBaseHealth); HB?.UpdateData();}} 
-    [DataMemberIgnore]
-    public FixedFloat MaxHealth => InitialBaseHealth * MaxHealthMultiplier;
-   
-    public FixedFloat BonusHealth;
-    [DataMemberIgnore]
-    public FixedFloat MaxHealthMultiplier = 1;
+    public HealthBar HB;
+    public MatchManager matchManager;
+    private FixedFloat _health;
+
+    public FixedFloat Health
+    {
+        get => _health;
+        set
+        {
+            FixedFloat maxHealth = MaxHealth;
+    
+            if (value < 0)
+                value = 0;
+    
+            if (value > maxHealth)
+                value = maxHealth;
+    
+            _health = value;
+    
+            HB?.UpdateData();
+        }
+    }   
+    
+        public FixedFloat MaxHealth
+    {
+        get => InitialBaseHealth + BonusBaseHealth + BonusHealth;
+    }
+    private FixedFloat _bonusHealth;
+
+    public FixedFloat BonusHealth
+    {
+     get => _bonusHealth;
+     set
+     {
+           _bonusHealth = value;
+         HB?.UpdateData();
+     }
+    }
+    
+    
     [Display("MaxVidaBaseInicial", "Vida")]
-    public FixedFloat InitialBaseHealth;
-    public FixedFloat BonusBaseHealth;
+    private FixedFloat _initialBaseHealth;
+    [Display("MaxVidaBaseInicial", "Vida")]
+    public FixedFloat InitialBaseHealth {
+        get => _initialBaseHealth;
+        set { _initialBaseHealth = value; HB?.UpdateData(); }
+    }
+    public FixedFloat BonusBaseHealth => (HealthGrowthPerLevel * Level);
     
     //Regeneracao de vida
-    [DataMemberIgnore]
     public FixedFloat HealthRegen => BaseHealthRegen * HealthRegenMultiplier;
-    [DataMemberIgnore]
+    
     public FixedFloat HealthRegenMultiplier = 1;
     public FixedFloat BaseHealthRegen;
 
     //Defesas
-    [DataMemberIgnore]
+    
     public FixedFloat Armor => BaseArmor * ArmorMultiplier;
-    [DataMemberIgnore]
+    
     public FixedFloat ArmorMultiplier = 1;
     [Display("ArmorInicial", "Defences")]
     public FixedFloat BaseArmor;
     
-    [DataMemberIgnore]
+    
     public FixedFloat MagicResist => BaseMagicResist * MagicResistMultiplier;
-    [DataMemberIgnore]
+    
     public FixedFloat MagicResistMultiplier = 1;
     [Display("MagicResistInicial", "Defences")]
     public FixedFloat BaseMagicResist;
  
     //Level
+    private int _level = 0;
     [Display(null, "Level")]
-    public FixedFloat HealthGrowthPerLevel;
+    public int Level {
+        get => _level;
+        set { _level = value; HB?.UpdateData(); }
+    }
+    private FixedFloat _healthGrowthPerLevel;
+    [Display(null, "Level")]
+    public FixedFloat HealthGrowthPerLevel {
+        get => _healthGrowthPerLevel;
+        set { _healthGrowthPerLevel = value; HB?.UpdateData(); }
+    }
     [Display(null, "Level")]
     public FixedFloat ArmorGrowthPerLevel;
     [Display(null, "Level")]
     public FixedFloat MagicResistGrowthPerLevel;
  
+     public void Start(SimUnit owner)
+    {
+        matchManager = MatchManager.Instance;
+        parent = owner;
+        HB = parent.Get<HealthBar>();
+        matchManager.tickables.Add(this);
+    }
  
+    public void Tick(){
+
+        Health += matchManager.tickInterval * HealthRegen; 
+       
+        
+    }
+    
+   
 }
 
 public enum HealthBarStyle
 {
     Unit, Building, Simple
 }
+
+

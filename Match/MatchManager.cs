@@ -8,6 +8,7 @@ using Stride.Core.Mathematics;
 using Stride.Input;
 using Stride.Engine;
 using MindsMoba.Entities;
+using System.Drawing.Interop;
 
 namespace MindsMoba.Match;
 //AS ENTIDADES DEVEM SER SPAWNADAS VIA MATCHMANAGER PARA QUE O TICK FUNCIONE
@@ -15,16 +16,20 @@ namespace MindsMoba.Match;
 public class MatchManager : SyncScript
 {
 
-     public static MatchManager Instance { get; private set; }
+    private GameContext context;
+    public static MatchManager Instance { get; private set; }
     
 
-    List<SimulationTick> tickables = new List<SimulationTick>(); 
+    public List<SimulationTick> tickables = new List<SimulationTick>(); 
 
      Grid globalGrid = new Grid();
 
     public override void Start()
     {
+     this.Priority = -1000;
      Instance = this;
+     context = Services.GetService<GameContext>();
+     context.OnMatchStateChanged += OnMatchStateChanged;
     }
     
 
@@ -65,12 +70,12 @@ public class MatchManager : SyncScript
             return;
 
         
-        return;
+      
     }
 
     //LOGICA DE TICK DETERMINISTICA 
-    private FixedFloat tickInterval = 0.2;
-    private FixedFloat timePast = 0;
+    public readonly FixedFloat tickInterval = 0.05;
+    public FixedFloat timePast = 0;
 
     public override void Update()
     {
@@ -84,12 +89,26 @@ public class MatchManager : SyncScript
     
                 tickable.Tick();
                 
+                
             }
             
             timePast -= tickInterval;
     
         }   
     
+    
+    }
+    
+    public void OnMatchStateChanged(){
+    
+        if(context.inMatch == true)
+        {
+        
+        }
+        else
+        {
+        
+        }
     
     }
 }

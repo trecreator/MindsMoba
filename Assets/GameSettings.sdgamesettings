@@ -2,7 +2,7 @@
 Id: 2b87405e-c82a-41dd-b18c-896ff636deeb
 SerializedVersion: {Stride: 3.1.0.1}
 Tags: []
-DefaultScene: 83938a0a-8faf-4dcf-bc2c-4a297d322c16:Scenes/Valley
+DefaultScene: 188e4004-36bb-4abd-9bf8-0d0e93bc3d1e:Scenes/Boot
 GraphicsCompositor: 4a15b0a9-1354-444a-9acd-3af3a65b8394:GraphicsCompositor
 Defaults:
     - !Stride.Audio.AudioEngineSettings,Stride.Audio

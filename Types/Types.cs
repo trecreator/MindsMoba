@@ -144,8 +144,13 @@ public struct FixedFloat
 
     public static FixedFloat operator /(FixedFloat a, FixedFloat b)
     {
+        if(a.raw == 0){return (FixedFloat)0;}
+        if(b.raw == 0){return (FixedFloat)0;}
+        
+        
         FixedFloat result = new FixedFloat();
-        result.raw = (a.raw << SHIFT) / b.raw;
+        
+        result.raw = (int)(((long)a.raw << SHIFT) / b.raw);
         return result;
     }
 

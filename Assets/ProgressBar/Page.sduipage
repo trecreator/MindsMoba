@@ -15,7 +15,6 @@ Hierarchy:
                 Depth: 0.0
                 DepthAlignment: Front
                 Margin: {}
-                MinimumDepth: 500.0
                 MaximumWidth: 3.4028235E+38
                 MaximumHeight: 3.4028235E+38
                 MaximumDepth: 0.0
@@ -28,7 +27,7 @@ Hierarchy:
         -   UIElement: !Grid
                 Id: 2e6bc170-a488-436a-9fec-9b81acd17689
                 DependencyProperties: {}
-                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                BackgroundColor: {R: 208, G: 11, B: 11, A: 153}
                 Width: 0.0
                 Height: 0.0
                 Depth: 0.0
@@ -39,24 +38,63 @@ Hierarchy:
                 Name: FillGrid
                 Children:
                     f5e05fe1412ea673d8cc73cf1c154a27: !ImageElement ref!! fe436095-fc25-4d58-9037-47301cdbdb4a
+                    a95df28bbd946948700831c07d46d296: !ImageElement ref!! 2f6e13b8-ea13-409f-bed9-2dae211a8d00
+                    ad127feade089c032a0f1a23ea956a1c: !ImageElement ref!! 2f12e22c-a7bf-482a-a3aa-d33aaddbf857
                 RowDefinitions: {}
                 ColumnDefinitions:
-                    87be342165284570f84a7e507b220640: {}
-                    b5dc06b1b18d1de0fbece44d8676e9b0: {}
+                    87be342165284570f84a7e507b220640:
+                        MaximumSize: 50000.0
+                    b5dc06b1b18d1de0fbece44d8676e9b0:
+                        MaximumSize: 3.4028235E+38
                 LayerDefinitions: {}
+        -   UIElement: !ImageElement
+                Id: 2f12e22c-a7bf-482a-a3aa-d33aaddbf857
+                DependencyProperties:
+                    86825649b76250bb693e4b208613f453~GridBase.ColumnPropertyKey: 0
+                    dd3f99d7c55bf9a10876e08d2b60cd1a~Panel.ZIndexPropertyKey: -100
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 635.0
+                Height: 59.664433
+                DepthAlignment: Stretch
+                Margin: {Left: -317.0, Top: -29.832216, Right: -318.0, Bottom: -29.832216}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: Background
+                Source: !SpriteFromSheet
+                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:ProgressBar/InternBigProgressBar
+                Color: {R: 0, G: 0, B: 0, A: 255}
+                StretchType: Fill
+        -   UIElement: !ImageElement
+                Id: 2f6e13b8-ea13-409f-bed9-2dae211a8d00
+                DependencyProperties:
+                    86825649b76250bb693e4b208613f453~GridBase.ColumnPropertyKey: 0
+                    5bf1a104cd49f3398a57cac845bde773~Panel.ZIndexPropertyKey: -1
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 635.0
+                Height: 60.0
+                HorizontalAlignment: Left
+                DepthAlignment: Stretch
+                Margin: {Left: -317.0, Top: -29.832216, Right: -318.0, Bottom: -29.832216}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: AnimationBar
+                Source: !SpriteFromSheet
+                    Sheet: cc1cb666-30fa-49f4-a2b3-56d3ed0c6bd6:ProgressBar/SpriteSheet
+                Color: {R: 255, G: 124, B: 0, A: 255}
+                StretchType: Fill
         -   UIElement: !ImageElement
                 Id: 47af1aa1-7259-476f-ad9e-1148364851f2
                 DependencyProperties:
                     af122b463f1389066d7d10a21179536d~Panel.ZIndexPropertyKey: -1
                 BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
-                Width: 640.0
-                Height: 71.077644
+                Width: 650.0
+                Height: 700.0
                 Depth: 0.0
                 HorizontalAlignment: Center
                 VerticalAlignment: Center
                 Margin: {Left: 312.5, Top: 323.46158, Right: 312.5, Bottom: 323.461}
-                MinimumWidth: 650.0
-                MinimumHeight: 700.0
                 MaximumWidth: 3.4028235E+38
                 MaximumHeight: 3.4028235E+38
                 MaximumDepth: 3.4028235E+38
@@ -68,12 +106,16 @@ Hierarchy:
                 DependencyProperties:
                     86825649b76250bb693e4b208613f453~GridBase.ColumnPropertyKey: 0
                 BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
-                Width: 640.0
-                Height: 200.0
-                Margin: {}
+                Width: 635.0
+                Height: 60.0
+                HorizontalAlignment: Left
+                DepthAlignment: Stretch
+                Margin: {Left: -317.0, Top: -29.832216, Right: -318.0, Bottom: -29.832216}
                 MaximumWidth: 3.4028235E+38
                 MaximumHeight: 3.4028235E+38
                 MaximumDepth: 3.4028235E+38
+                Name: IE
                 Source: !SpriteFromSheet
                     Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:ProgressBar/InternBigProgressBar
                 Color: {R: 255, G: 255, B: 255, A: 255}
+                StretchType: Fill

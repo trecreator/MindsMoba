@@ -1,0 +1,18 @@
+!MaterialAsset
+Id: ff5f1ed0-58f7-4aaf-8014-79a3ecceb0a4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Attributes:
+    Tessellation: !MaterialTessellationFlatFeature
+        TriangleSize: 12.0
+        AdjacentEdgeAverage: false
+    Surface: !MaterialNormalMapFeature
+        NormalMap: !ComputeTextureColor
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 1.0, Y: 1.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+    Overrides:
+        UVScale: {X: 1.0, Y: 1.0}
+Layers: {}
