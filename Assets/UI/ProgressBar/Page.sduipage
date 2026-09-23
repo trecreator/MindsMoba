@@ -62,7 +62,7 @@ Hierarchy:
                 MaximumDepth: 3.4028235E+38
                 Name: Background
                 Source: !SpriteFromSheet
-                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:ProgressBar/InternBigProgressBar
+                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:UI/ProgressBar/InternBigProgressBar
                 Color: {R: 0, G: 0, B: 0, A: 255}
                 StretchType: Fill
         -   UIElement: !ImageElement
@@ -81,7 +81,7 @@ Hierarchy:
                 MaximumDepth: 3.4028235E+38
                 Name: AnimationBar
                 Source: !SpriteFromSheet
-                    Sheet: cc1cb666-30fa-49f4-a2b3-56d3ed0c6bd6:ProgressBar/SpriteSheet
+                    Sheet: cc1cb666-30fa-49f4-a2b3-56d3ed0c6bd6:UI/ProgressBar/SpriteSheet
                 Color: {R: 255, G: 124, B: 0, A: 255}
                 StretchType: Fill
         -   UIElement: !ImageElement
@@ -99,7 +99,7 @@ Hierarchy:
                 MaximumHeight: 3.4028235E+38
                 MaximumDepth: 3.4028235E+38
                 Source: !SpriteFromSheet
-                    Sheet: c0b69fe4-34e9-4f05-8315-5630ce6732d6:ProgressBar/ExternBigProgressBar
+                    Sheet: c0b69fe4-34e9-4f05-8315-5630ce6732d6:UI/ProgressBar/ExternBigProgressBar
                 Color: {R: 255, G: 255, B: 255, A: 255}
         -   UIElement: !ImageElement
                 Id: fe436095-fc25-4d58-9037-47301cdbdb4a
@@ -116,6 +116,6 @@ Hierarchy:
                 MaximumDepth: 3.4028235E+38
                 Name: IE
                 Source: !SpriteFromSheet
-                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:ProgressBar/InternBigProgressBar
+                    Sheet: 590bf748-79a7-4e24-9b5c-e2b6f8781550:UI/ProgressBar/InternBigProgressBar
                 Color: {R: 255, G: 255, B: 255, A: 255}
                 StretchType: Fill

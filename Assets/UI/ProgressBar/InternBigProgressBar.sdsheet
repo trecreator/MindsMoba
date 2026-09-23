@@ -7,7 +7,7 @@ ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
 Packing: {}
 Sprites:
     b7784eab1669ad17e914efb999002920:
-        Source: !file ../../Resources/UI/ProgressBar/BigProgressBarIntern.png
+        Source: !file ../../../Resources/UI/ProgressBar/BigProgressBarIntern.png
         Name: BigProgressBarIntern
         TextureRegion: {X: 0, Y: 0, Width: 2086, Height: 196}
         Center: {X: 0.0, Y: 0.0}

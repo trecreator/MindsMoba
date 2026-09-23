@@ -7,7 +7,79 @@ Offset: {X: 0.0, Y: 0.0, Z: 0.0}
 Hierarchy:
     RootParts:
         - ref!! e841ac0d-56aa-4c7e-bd25-91b461e4d35b
+        - ref!! 750b9cf9-3627-4d12-bea6-7dd05dba6c3f
+        - ref!! 57f49992-7a41-4839-9c47-6bc84fbd68ed
+        - ref!! d5d02751-4d99-4f67-9e84-4c20ba84eb02
     Parts:
+        -   Entity:
+                Id: 57f49992-7a41-4839-9c47-6bc84fbd68ed
+                Name: Sphere
+                Components:
+                    beb1dac1a4b25d9d7c81e1cf22da7fcd: !TransformComponent
+                        Id: 8f98988d-81b6-4866-808e-f52473d20af5
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    0b43af99593d247e4e616765aa29d336: !ModelComponent
+                        Id: 04a555c6-dfd9-41f2-adea-cea8caed8a8a
+                        Model: 4df44d2d-a59f-4d71-8bc4-1ec2a179d226:Sphere
+                        Materials: {}
+        -   Entity:
+                Id: 750b9cf9-3627-4d12-bea6-7dd05dba6c3f
+                Name: MainCamera
+                Components:
+                    e91226d37051f03902388521604f1c06: !TransformComponent
+                        Id: a37d6d44-a4a8-4913-bd71-5757488525af
+                        Position: {X: 2.9227657, Y: 6.595, Z: 8.749}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children:
+                            7ae5fe6e04c88c53dae7f10f3e36c197: ref!! f4c03e9d-eede-47c8-b5e5-01f4eda9ede5
+        -   Entity:
+                Id: b7d8b3e8-7e0f-407e-b57d-1439166190c6
+                Name: MainCamera
+                Components:
+                    40dc1c849805a5000a277b18a805d5d8: !TransformComponent
+                        Id: f4c03e9d-eede-47c8-b5e5-01f4eda9ede5
+                        Position*: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: -0.43373516, Y: 0.33788943, Z: 0.17965901, W: 0.8157371}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ac5f78b3f39836b2cc5d598686df61a6: !CameraComponent
+                        Id: 42f7297e-d09c-45be-a3a4-6a77d04944bd
+                        Name: null
+                        Projection: Perspective
+                        VerticalFieldOfView: 40.0
+                        Slot: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
+                    eb94beba4a9b7f9ead942fc0405aa1fc: !MindsMoba.Player.CameraScript,MindsMoba
+                        Id: 056d5a92-27e0-477d-babb-f274f6148e54
+            Base:
+                BasePartAsset: 2c936f30-5669-46d5-b103-cc0bbe1b8479:Scenes/MainCamera
+                BasePartId: a892911b-b2f8-4671-b0ce-8f13be252139
+                InstanceId: 36b4a276-acfa-4615-b960-a49bf82f7b66
+        -   Entity:
+                Id: d5d02751-4d99-4f67-9e84-4c20ba84eb02
+                Name: MainHUD
+                Components:
+                    5028f43487467f1218b69f27434c1994: !TransformComponent
+                        Id: 750e53f8-83ad-4315-84bd-1cc62fc0c192
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    824faad96aef7f00b384dcda666c0d22: !UIComponent
+                        Id: f695f635-a923-4075-86cb-f5c3ef7fe883
+                        Page: 65fabcd8-2809-487c-9f94-6b7ba6014e6b:UI/MainHUD/MainHUD
+                        Resolution: {X: 1280.0, Y: 720.0, Z: 1000.0}
+                        Size: {X: 1.28, Y: 0.72, Z: 1.0}
+                        RenderGroup: Group26
+                    0d9c0d69a821bb66cab97c04cadde2ae: !MindsMoba.MainHUDScript,MindsMoba
+                        Id: ec559968-33aa-4cf3-b352-0ce4a4ca2b2d
+            Base:
+                BasePartAsset: a65a868d-18ec-46e2-9b50-e5867a0f2f3e:Scenes/MainHUD
+                BasePartId: 316a0328-2e25-48a4-8886-356f770c418b
+                InstanceId: 19d821f0-9285-4927-b5c0-d5ef19d984e0
         -   Entity:
                 Id: e841ac0d-56aa-4c7e-bd25-91b461e4d35b
                 Name: BootComponent

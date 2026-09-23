@@ -6,8 +6,8 @@ C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.AssemblyInfoInputs.cache
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.AssemblyInfo.cs
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.sourcelink.json
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.dll
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\refint\MindsMoba.dll
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.pdb
 C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\ref\MindsMoba.dll
-C:\Users\Pichau\Stride Projects\MindsMoba\MindsMoba\obj\Debug\net10.0\MindsMoba.sourcelink.json

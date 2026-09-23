@@ -208,6 +208,18 @@
     {
       "code": "NU1903",
       "level": "Warning",
+      "message": "O pacote 'SSH.NET' 2023.0.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-mggc-4xg6-vcxf",
+      "projectPath": "C:\\Users\\Pichau\\Stride Projects\\MindsMoba\\MindsMoba\\MindsMoba.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Pichau\\Stride Projects\\MindsMoba\\MindsMoba\\MindsMoba.csproj",
+      "libraryId": "SSH.NET",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
       "message": "O pacote 'SSH.NET' 2023.0.1 tem uma alta vulnerabilidade de gravidade conhecida, https://github.com/advisories/GHSA-q939-rpr3-3284",
       "projectPath": "C:\\Users\\Pichau\\Stride Projects\\MindsMoba\\MindsMoba\\MindsMoba.csproj",
       "warningLevel": 1,

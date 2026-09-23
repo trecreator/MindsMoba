@@ -1,15 +1,15 @@
 !SpriteSheet
-Id: c0b69fe4-34e9-4f05-8315-5630ce6732d6
+Id: cc1cb666-30fa-49f4-a2b3-56d3ed0c6bd6
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Type: UI
 ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
 Packing: {}
 Sprites:
-    3ba1a37bcf0f619fefc60f427f6b5de5:
-        Source: !file ../../Resources/UI/ProgressBar/BigProgressBarExtern.png
-        Name: BigProgressBarExtern
-        TextureRegion: {X: 0, Y: 0, Width: 2125, Height: 236}
+    3820148191d0b9487a5e47876768fd97:
+        Source: !file ../../../../../../Downloads/ImpactBar.png
+        Name: ImpactBar
+        TextureRegion: {X: 370, Y: 0, Width: 1756, Height: 237}
         Center: {X: 0.0, Y: 0.0}
         Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
         BorderColor: {R: 0, G: 0, B: 0, A: 0}

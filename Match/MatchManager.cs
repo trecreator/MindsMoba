@@ -9,6 +9,7 @@ using Stride.Input;
 using Stride.Engine;
 using MindsMoba.Entities;
 using System.Drawing.Interop;
+using MindsMoba.Player;
 
 namespace MindsMoba.Match;
 //AS ENTIDADES DEVEM SER SPAWNADAS VIA MATCHMANAGER PARA QUE O TICK FUNCIONE
@@ -101,14 +102,7 @@ public class MatchManager : SyncScript
     
     public void OnMatchStateChanged(){
     
-        if(context.inMatch == true)
-        {
         
-        }
-        else
-        {
-        
-        }
     
     }
 }

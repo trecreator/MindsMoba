@@ -12,15 +12,15 @@ Hierarchy:
                 Components:
                     40dc1c849805a5000a277b18a805d5d8: !TransformComponent
                         Id: 8b18a7a5-a023-4f0c-87dd-2fcde85225b5
-                        Position: {X: -2.0, Y: 2.0, Z: 2.0}
-                        Rotation: {X: -0.23087429, Y: 0.76817393, Z: 0.39988604, W: 0.44350538}
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: -0.43373516, Y: 0.33788943, Z: 0.17965901, W: 0.8157371}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     ac5f78b3f39836b2cc5d598686df61a6: !CameraComponent
                         Id: 2297c2ea-7049-44c2-a1a4-6f3d4d6b68f4
                         Name: null
                         Projection: Perspective
+                        VerticalFieldOfView: 40.0
                         Slot: 297c05cb-60f9-4b2b-af40-c8f1d5763dba
                     eb94beba4a9b7f9ead942fc0405aa1fc: !MindsMoba.Player.CameraScript,MindsMoba
                         Id: ed79394d-a7bc-41ef-a212-8febf6d2d5ee
-                        LockInChamp: false

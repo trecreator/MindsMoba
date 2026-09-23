@@ -1,0 +1,72 @@
+!UIPageAsset
+Id: 559817e1-bb78-46bd-9df7-41a68f791c04
+SerializedVersion: {Stride: 2.1.0.1}
+Tags: []
+Design:
+    Resolution: {X: 1280.0, Y: 720.0, Z: 1000.0}
+Hierarchy:
+    RootParts:
+        - !Grid ref!! ffd99d81-89d7-423f-8c9d-072475393f25
+    Parts:
+        -   UIElement: !Button
+                Id: 083ada4c-43f7-4657-b923-f8ff76b85118
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                DrawLayerNumber: 2
+                Width: 398.0
+                Height: 130.0
+                Margin: {Left: 443.5, Top: 295.0, Right: 438.5, Bottom: 295.0}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: FindMatchButton
+                Content: !TextBlock ref!! e4d9d62a-0b8f-4d9b-9f79-932de922c830
+                PressedImage: !SpriteFromSheet
+                    Sheet: 1be3340c-b797-4557-bff7-d9be92dfdb42:StrideUIDesigns
+                    CurrentFrame: 2
+                NotPressedImage: !SpriteFromSheet
+                    Sheet: 1be3340c-b797-4557-bff7-d9be92dfdb42:StrideUIDesigns
+                    CurrentFrame: 1
+                MouseOverImage: !SpriteFromSheet
+                    Sheet: 1be3340c-b797-4557-bff7-d9be92dfdb42:StrideUIDesigns
+                Color: {R: 255, G: 255, B: 255, A: 255}
+        -   UIElement: !Canvas
+                Id: 781a7d95-0f36-489b-a19a-6fdfd22739bb
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: FindMatchCanvas
+                Children: {}
+        -   UIElement: !TextBlock
+                Id: e4d9d62a-0b8f-4d9b-9f79-932de922c830
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                HorizontalAlignment: Center
+                VerticalAlignment: Center
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Text: Find Match
+                Font: c90f3988-0544-4cbe-993f-13af7d9c23c6:StrideDefaultFont
+                TextSize: 20.0
+                TextColor: {R: 240, G: 240, B: 240, A: 255}
+                OutlineColor: {R: 0, G: 0, B: 0, A: 255}
+                OutlineThickness: 0.0
+        -   UIElement: !Grid
+                Id: ffd99d81-89d7-423f-8c9d-072475393f25
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Children:
+                    5936e62b912a7cbc45ccc3bb98b9e5bf: !Canvas ref!! 781a7d95-0f36-489b-a19a-6fdfd22739bb
+                    b72bb13865db1282d53af57620a1fc12: !Button ref!! 083ada4c-43f7-4657-b923-f8ff76b85118
+                RowDefinitions: {}
+                ColumnDefinitions: {}
+                LayerDefinitions: {}

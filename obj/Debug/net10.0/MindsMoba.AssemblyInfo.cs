@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MindsMoba")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8b4651d8a1ef67d12209ebfc9d67fc6e1b98324")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2fbb665f4bb6c568e9b5bc829721f404b77217e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MindsMoba")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MindsMoba")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

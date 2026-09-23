@@ -1,0 +1,65 @@
+!UIPageAsset
+Id: 65fabcd8-2809-487c-9f94-6b7ba6014e6b
+SerializedVersion: {Stride: 2.1.0.1}
+Tags: []
+Design:
+    Resolution: {X: 1280.0, Y: 720.0, Z: 1000.0}
+Hierarchy:
+    RootParts:
+        - !Grid ref!! cb87e812-2998-421a-9742-b05408d7c02b
+    Parts:
+        -   UIElement: !ImageElement
+                Id: 6a288bcd-30e4-4de6-b406-c49b851d39a3
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 35.09757
+                Height: 19.712334
+                Margin: {Back: 5.0, Front: 5.0}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: LockStateImage
+                Source: !SpriteFromSheet
+                    Sheet: null
+                Color: {R: 191, G: 191, B: 191, A: 255}
+        -   UIElement: !Button
+                Id: adfb6398-2b62-4780-89d3-af4318a93e0f
+                DependencyProperties:
+                    5b649b8c8d8006e56f4b276c0a654970~Panel.ZIndexPropertyKey: 0
+                BackgroundColor: {R: 0, G: 105, B: 242, A: 255}
+                DrawLayerNumber: 2
+                Width: 40.0
+                Height: 40.0
+                Depth: 0.0
+                Margin: {}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Name: ToggleLockCameraButton
+                Padding: {Left: 0.0, Top: 0.0, Right: 0.0, Bottom: 0.0}
+                Content: !ImageElement ref!! 6a288bcd-30e4-4de6-b406-c49b851d39a3
+                PressedImage: !SpriteFromSheet
+                    Sheet: null
+                NotPressedImage: !SpriteFromSheet
+                    Sheet: null
+                    CurrentFrame: 1
+                MouseOverImage: !SpriteFromSheet
+                    Sheet: null
+                Color: {R: 0, G: 120, B: 192, A: 255}
+        -   UIElement: !Grid
+                Id: cb87e812-2998-421a-9742-b05408d7c02b
+                DependencyProperties: {}
+                BackgroundColor: {R: 0, G: 0, B: 0, A: 0}
+                Width: 45.0
+                Height: 45.0
+                HorizontalAlignment: Right
+                VerticalAlignment: Bottom
+                Margin: {Right: 14.0, Bottom: 11.0}
+                MaximumWidth: 3.4028235E+38
+                MaximumHeight: 3.4028235E+38
+                MaximumDepth: 3.4028235E+38
+                Children:
+                    d2f63246efbb5488ef427ce513c90500: !Button ref!! adfb6398-2b62-4780-89d3-af4318a93e0f
+                RowDefinitions: {}
+                ColumnDefinitions: {}
+                LayerDefinitions: {}

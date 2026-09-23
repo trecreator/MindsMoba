@@ -1,0 +1,26 @@
+!PrefabAsset
+Id: a65a868d-18ec-46e2-9b50-e5867a0f2f3e
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+Hierarchy:
+    RootParts:
+        - ref!! 316a0328-2e25-48a4-8886-356f770c418b
+    Parts:
+        -   Entity:
+                Id: 316a0328-2e25-48a4-8886-356f770c418b
+                Name: MainHUD
+                Components:
+                    5028f43487467f1218b69f27434c1994: !TransformComponent
+                        Id: 1dd6e8c5-3f44-4a54-b2f5-b30ba26f7e5f
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    824faad96aef7f00b384dcda666c0d22: !UIComponent
+                        Id: 1533810a-70f4-4aff-8a24-fd1aaa52eb75
+                        Page: 65fabcd8-2809-487c-9f94-6b7ba6014e6b:UI/MainHUD/MainHUD
+                        Resolution: {X: 1280.0, Y: 720.0, Z: 1000.0}
+                        Size: {X: 1.28, Y: 0.72, Z: 1.0}
+                        RenderGroup: Group26
+                    0d9c0d69a821bb66cab97c04cadde2ae: !MindsMoba.MainHUDScript,MindsMoba
+                        Id: 5c396245-8091-4671-8579-4c93a4243880

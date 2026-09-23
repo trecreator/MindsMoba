@@ -6,62 +6,101 @@ using System.Threading.Tasks;
 using Stride.Core.Mathematics;
 using Stride.Input;
 using Stride.Engine;
+using SharpFont.PostScript;
+using SharpDX.Direct3D11;
+using SharpFont;
+using MindsMoba.Match;
 
 namespace MindsMoba.Player;
 
 public class CameraScript : SyncScript
 {
-    private float cameraSpeed => 1f * (float)delta;
-    private float edgeScrollSpeed => 0.5f * (float)delta;
+    private GameContext gameContext;
+
+    private float cameraSpeed = 4.5f;
+    private float edgeScrollSpeed = 1.5f;
     private double delta;
     
-    public bool LockInChamp = false;
+    private float movimentoX = 0f;
+    private float movimentoY = 0f;
+
     private float edgeScrollMinTolerance = 0.05f;
     private float edgeScrollMaxTolerance = 0.95f;
     private Vector2 mousePosition;
     
-    private CameraComponent camera;
+
 
     public override void Start()
     {
-       camera = Entity.Get<CameraComponent>();
+     gameContext = Game.Services.GetService<GameContext>();
     }
 
     public override void Update()
     {
+      
+      float velAtual = cameraSpeed;
       delta = Game.UpdateTime.Elapsed.TotalSeconds;
       mousePosition = Input.MousePosition;
+      float alvoX = 0f;
+      float alvoY = 0f;
       
-      if(LockInChamp == false){
+      if(gameContext.isCameraLocked == false){
       
       //EdgeScroll Movement
-      if(mousePosition.X < edgeScrollMinTolerance) //Superior
+      if(mousePosition.X < edgeScrollMinTolerance) //Esquerda
       {
-        Entity.Transform.Position.X -= (edgeScrollSpeed);
+        alvoX = -edgeScrollSpeed;
+        
       } 
       
-      if(mousePosition.X > edgeScrollMaxTolerance) //Inferior
+      if(mousePosition.X > edgeScrollMaxTolerance) //Direita
       {
-        Entity.Transform.Position.X += edgeScrollSpeed;
+        alvoX = edgeScrollSpeed;
+      
+      } 
+      
+      if(mousePosition.Y < edgeScrollMinTolerance) //Baixo
+      {
+         alvoY =  edgeScrollSpeed;
+        
       }
       
-      if(mousePosition.Y < edgeScrollMinTolerance) //Esquerda
+      if(mousePosition.Y > edgeScrollMaxTolerance) //Cima
       {
-        Entity.Transform.Position.Z += edgeScrollSpeed;
-      }
+         alvoY =  -edgeScrollSpeed;
+       
+      } 
       
-      if(mousePosition.Y > edgeScrollMaxTolerance) //Direita
-      {
-        Entity.Transform.Position.Z -= edgeScrollSpeed;
-      }
+      float bonus;
+      if(Input.IsKeyDown(Keys.LeftShift)){bonus = 3.5f;}else {bonus = 0;};
       
       //WASD Movement
-      if(Input.IsKeyDown(Keys.W)){Entity.Transform.Position.X -= cameraSpeed; };
-      if(Input.IsKeyDown(Keys.A)){Entity.Transform.Position.Z -= cameraSpeed; };
-      if(Input.IsKeyDown(Keys.S)){Entity.Transform.Position.X += cameraSpeed; };
-      if(Input.IsKeyDown(Keys.D)){Entity.Transform.Position.Z += cameraSpeed; };
-      };
+      if(Input.IsKeyDown(Keys.W)){ alvoY += (cameraSpeed + bonus);};
+      if(Input.IsKeyDown(Keys.A)){ alvoX -= (cameraSpeed + bonus);};
+      if(Input.IsKeyDown(Keys.S)){ alvoY -= (cameraSpeed + bonus);};
+      if(Input.IsKeyDown(Keys.D)){ alvoX += (cameraSpeed + bonus);};
       
-      //LEMBRAR DE ADD ESSE SCRIPT NO OBJETO DA CAMERA
-    }
+    movimentoX = MathUtil.Lerp(movimentoX,alvoX,(9.5f * (float)delta));
+    movimentoY = MathUtil.Lerp(movimentoY,alvoY,(9.5f * (float)delta));
+    
+    Vector3 forwardDirection = Entity.Transform.LocalMatrix.Forward;
+    forwardDirection.Y = 0;
+    forwardDirection.Normalize();
+    
+    Vector3 rightDirection = Entity.Transform.LocalMatrix.Right;
+    rightDirection.Y = 0;
+    rightDirection.Normalize();
+    
+    Entity.Transform.Position += (forwardDirection * movimentoY  * (float)delta);
+    Entity.Transform.Position += (rightDirection * movimentoX * (float)delta);
+    
+        } 
+        else //Se a camera for fixa no campeao...
+        {
+            if(gameContext.playerChampion != null)
+            {
+             Entity.Transform.Position = gameContext.playerChampion.Transform.Position;
+            }
+        }
+    } 
 }

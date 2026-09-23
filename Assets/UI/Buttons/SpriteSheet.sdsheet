@@ -1,0 +1,36 @@
+!SpriteSheet
+Id: 4055e492-29a1-44f7-85ba-8129ab9b0890
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Type: UI
+ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+Packing: {}
+Sprites:
+    604a69b6c0419d243efbe1db33808f5a:
+        Source: !file ../../../../../../Downloads/Botao.png
+        Name: Botao
+        TextureRegion: {X: 0, Y: 0, Width: 100, Height: 100}
+        Center: {X: 0.0, Y: 0.0}
+        Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
+        BorderColor: {R: 0, G: 0, B: 0, A: 0}
+    626957d6f1e2b75ef297e3cc1fef1ae6:
+        Source: !file ../../../../../../Downloads/BotaoAfundado.png
+        Name: BotaoAfundado
+        TextureRegion: {X: 0, Y: 0, Width: 90, Height: 90}
+        Center: {X: 0.0, Y: 0.0}
+        Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
+        BorderColor: {R: 0, G: 0, B: 0, A: 0}
+    6a796c5d57a425a47925323ccca48d3b:
+        Source: !file ../../../../../../Downloads/BotaoAfundadoHover.png
+        Name: BotaoAfundadoHover
+        TextureRegion: {X: 0, Y: 0, Width: 90, Height: 90}
+        Center: {X: 0.0, Y: 0.0}
+        Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
+        BorderColor: {R: 0, G: 0, B: 0, A: 0}
+    991b1e5201e66d2d3114786f6e8aab58:
+        Source: !file ../../../../../../Downloads/BotaoAfundadoHover-1.png
+        Name: BotaoAfundadoPressed
+        TextureRegion: {X: 0, Y: 0, Width: 90, Height: 90}
+        Center: {X: 0.0, Y: 0.0}
+        Borders: {X: 0.0, Y: 0.0, Z: 0.0, W: 0.0}
+        BorderColor: {R: 0, G: 0, B: 0, A: 0}
